@@ -1,0 +1,5 @@
+from .user_repository import UserRepository
+from .teacher_repository import TeacherRepository
+from .recruitment_repository import RecruitmentRepository
+from .analytics_repository import AnalyticsRepository
+from .notification_repository import NotificationRepository
